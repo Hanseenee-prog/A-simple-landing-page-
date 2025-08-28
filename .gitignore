@@ -1,0 +1,37 @@
+# --- OS / System Files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Dependencies ---
+node_modules/
+
+# --- Build / Output ---
+dist/
+build/
+out/
+.cache/
+.temp/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Environment / Secrets ---
+.env
+.env.*   # .env.local, .env.production, etc.
+
+# --- Miscellaneous ---
+*.bak
+*.tmp
+
+# --- Optional: If using images / uploads, keep your source only ---
+# public/uploads/
+# images/temp/

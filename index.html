@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Product Landing Page</title>
+		<link rel="stylesheet" href="/css/styles.css">		
+		<link rel="stylesheet" href="/css/fontawesome.min.css">		
+		<link rel="stylesheet" href="/css/all.min.css">
+		<!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css"> -->
+	</head>
+	
+	<body>
+		<div id="page-wrapper">
+			<header id="header">
+				<div id="logo-section">
+					<img src="/images/Main%20logo.jpg" id="header-img">
+				</div>
+				<nav id="nav-bar">
+					<div class="nav-links" id="navLinks">
+						<i class="fa fa-times" onclick="hideMenu()" id="navLinks"></i>
+						<ul>
+							<li><a class="nav-link" href="#description">Features</a></li>				
+							<li><a class="nav-link" href="#main-video">How it Works</a></li>
+							<li><a class="nav-link" href="#container">Pricing</a></li>
+						</ul>
+					 </div>
+					 <i class="fa fa-bars" onclick="showMenu()"></i>
+				</nav>
+			</header>
+
+			<main id="main">
+				<form id="form" action="#" target="_blank">
+					<h2 id="form-header">Comfortable & Cozy Homes</h2>
+					<input type="email" id="email" name="email" placeholder="Enter your email..." required>
+					<input type="submit" id="submit" value="Submit">
+				</form>
+
+				<section class="description" id="description">
+					<div class="icons">
+						<i class="fa fa-magic"></i>
+						<h2 id="description-text">Beautiful Designs</h2>
+						<p id="p-text">We create beautiful house designs that reflects your personality, creating spaces thats fits you uniquely and maximize comfort.</p>
+					</div>
+
+					<div class="icons">
+						<i class="fa fa-cube"></i>
+						<h2 id="description-text">Solid Layout</h2>
+						<p id="p-text">We give Both 2D and 3D representations of our drawings to show you the interior layout, giving you a feel of the materials, lighting, and colors used.</p>
+					</div>
+
+					<div class="icons">
+						<i class="fa fa-book"></i>
+						<h2 id="description-text">Project Management</h2>
+						<p id="p-text">We oversee the our projects, relieving you of the day-to-day task. We also handle the budgetting and invoicing.</p>
+					</div>
+				</section>
+			</main>
+			
+			<div class="sub-wrapper">
+				<section id="main-video">
+					<iframe id="video" width="" height="225" src="https://www.youtube.com/embed/YD7UJBnht7g?si=eXw0w_Da5xq6uZP5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+				</section>
+
+				<section class="container" id="container">
+					<div class="box">
+						<header class="box-header">Lorem</header>
+						<img src="/images/Cozyroom1.jpg" alt="cozy">
+						<h3>$100</h3>
+						<p class="box-p">Lorem ipsum dolor sit amet, consecteur adipiscing elit.
+						Pellentesque aliquet turpis nulla.</p>
+						<button class="btn" id="btn">Click</button>
+					</div>
+
+					<div class="box">
+						<header class="box-header">Lorem</header>
+						<img src="/images/Cozrroom2.jpg" alt="cozy">
+						<h3>$75</h3>
+						<p class="box-p">Lorem ipsum dolor sit amet, consecteur adipiscing elit.
+						Pellentesque aliquet turpis nulla.</p>
+						<button class="btn" id="btn">Click</button>
+					</div>
+
+					<div class="box">
+						<header class="box-header">Lorem</header>
+						<img src="/images/Cozyroom3.jpg" alt="cozy">
+						<h3>$300</h3>
+						<p class="box-p">Lorem ipsum dolor sit amet, consecteur adipiscing elit.
+						Pellentesque aliquet turpis nulla.</p>
+						<button class="btn" id="btn">Click</button>
+					</div>
+				</section>
+			</div>
+				
+				<footer id="footer">
+					<ul class="footer-ul">
+						<li>
+							<a class="footer-link" href="#">
+								<i class="fab fa-instagram"></i>Instagram 
+							</a>
+						</li>
+						<li>
+							<a class="footer-link" href="#">
+								<i class="fab fa-youtube"></i>Youtube
+							</a>
+						</li>
+						<li>
+							<a class="footer-link" href="#">
+							<i class="fab fa-facebook"></i>Facebook
+							</a>
+						</li>				
+					</ul>
+
+					<p>&copy; Copyright 2024, HEE Build.</p>
+				</footer>
+			</div>
+		<script>
+		
+			var navLinks = document.getElementById("navLinks");
+			
+			function showMenu() {
+				navLinks.style.right = "0";
+			}
+			
+			function hideMenu() {
+				navLinks.style.right = "-200px";
+			}
+			
+		</script>
+	</body>
+</html>

@@ -227,6 +227,11 @@ body {
 }
 
 @media (max-width: 500px) {
+	#header-img {
+		width: 50%;
+		margin-top: 18px;
+		position: relative;
+	}
 	.description {
 		width: 80vw;
 		display: block;
@@ -256,6 +261,17 @@ body {
 		width: 90%;
 		position: relative;
 		left: -25%;
+	}
+
+	.footer-ul {
+		margin: 0 auto;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+	}
+
+	.footer-ul li {
+		margin: 2px;
 	}
 }
 

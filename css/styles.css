@@ -140,8 +140,8 @@ body {
 
 #form #email:focus {
 	outline: none;
-	border: 3px solid #e5b807;
-	border-radius: 5px;
+	/* border: 3px solid #e5b807;
+	border-radius: 5px; */
 }
 
 #form #email::placeholder {
@@ -166,6 +166,10 @@ body {
 
 #form #submit:hover {
     background-color: goldenrod;
+}
+
+#description-text {
+	margin: 25px;
 }
 
 @media (max-width: 800px) {
@@ -310,6 +314,7 @@ body {
 	width: 100%;
 	border-radius: 5px;
 	transition: 0.5s ease;
+	aspect-ratio: 16 / 9;
 }
 
 #main-video iframe:hover {
